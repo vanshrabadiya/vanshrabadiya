@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=20&duration=4000&pause=1500&color=c8b6ff&background=0b071300&center=true&vCenter=true&width=500&lines=Founder%2C+MyBite+AI;AI+Architect+%26+SaaS+Builder;I+don't+just+plan+-+I+ship." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=20&duration=4000&pause=1500&color=c8b6ff&background=0b071300&center=true&vCenter=true&width=500&lines=AI+Architect+%26+SaaS+Builder;I+don't+just+plan+-+I+ship." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  I build and scale next-generation SaaS products powered by autonomous agentic systems. Currently focused on redefining macro-nutrition tracking at <b>MyBite AI</b> and engineering high-velocity software systems.
+  I build and scale next-generation SaaS products powered by autonomous agentic systems. Engineering high-velocity software systems.
 </p>
 
 <p align="center">
@@ -24,39 +24,6 @@
 
 
 ---
-
-### 🔒 Private & Closed-Source Repositories
-
-To maintain strict commercial confidentiality and protect proprietary code structures, my core systems are kept in **7 private repositories**:
-
-* 🥑 **mybite** — `PRIVATE`  
-  *AI powered calorie tracker. The core application logic and database modules for MyBite AI.*
-  
-* 🌌 **Vansh-Rabadiya-portfolio** — `PRIVATE`  
-  *Vansh Rabadiya portfolio with advanced 3D animation.*
-
-* 🛰️ **nova.io** — `PRIVATE`  
-  *TypeScript engine and core backend system modules.*
-
-* 🔌 **Bluenodes** — `PRIVATE`  
-  *Build Secure, Compliant AI for Your Enterprise.*
-
-* ⚙️ **glassy-ai** — `PRIVATE`  
-  *Sleek business workflow automation platform run by coordinated agents.*
-
-* 💳 **Vortex-Pay** — `PRIVATE`  
-  *Global stablecoin payroll and invoicing processor for remote teams.*
-
-* 💎 **Looks-UI** — `PRIVATE`  
-  *A premium, interactive library of 3D glassmorphic components designed with Spline and CSS.*
-
-*Access to closed-source codebases is restricted for privacy reasons.*
-
----
-
-### 🛠️ Tooling Command
-
-`Antigravity` • `Google Jules` • `Google Stitch` • `Supabase` • `Vercel` • `Firebase` • `Spline 3D` • `Vanilla CSS` • `Git`
 
 ---
 
