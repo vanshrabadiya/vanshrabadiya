@@ -22,11 +22,6 @@
 
 ---
 
-### 🏆 Flagship Product & Proof of Work
-
-* 🥑 **MyBite AI** — [mybite.site](https://mybite.site)  
-  *Healthy eating outside. Scan any restaurant menu or meal photo for instant nutrition data. The fastest calorie tracker designed for weight loss and GLP-1 goals.*
-
 
 ---
 
